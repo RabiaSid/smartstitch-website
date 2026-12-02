@@ -2,6 +2,7 @@ export type Guide = {
   slug: string; title: string; word: string; desc: string; date: string; read: string;
   lead: string; sections: { h: string; p: string[]; list?: string[] }[];
   faq: [string, string][];
+  related?: [string, string][];
 };
 
 export const GUIDES: Guide[] = [
@@ -57,6 +58,7 @@ export const GUIDES: Guide[] = [
       ['Is a higher GSM always better?', 'No. It depends on the use and climate. Heavier feels premium and warmer, lighter is cooler and more breathable.'],
       ['How do I confirm the GSM of my order?', 'Ask for the fabric spec in writing before you approve the order, and check it against a sample piece.'],
     ],
+    related: [['Custom T-shirts: 180 GSM ring-spun cotton, bulk from 50 pieces', '/custom/t-shirts'], ['Custom hoodies and sweatshirts in heavier fleece', '/custom/hoodies'], ['Compare all fabrics in the fabric guide', '/fabric-guide'], ['Get a quote with your preferred GSM', '/quote']],
   },
   {
     slug: 'tech-pack-for-custom-apparel',
@@ -92,5 +94,25 @@ export const GUIDES: Guide[] = [
       ['How long does shipping take?', 'Express couriers are typically the fastest option, but timing depends on the destination and customs clearance. We confirm the estimate when we quote.'],
       ['Do I pay import duty?', 'It depends on the shipping terms and your country. Check current rules with your customs broker or courier.'],
     ],
+  },
+  {
+    slug: 'how-much-fabric-for-a-shirt',
+    title: 'How much fabric is needed for a shirt? Meters, kilograms and GSM explained',
+    word: 'FABRIC', date: '2026-12-02', read: '4 min',
+    desc: 'Estimate how many meters of fabric a T-shirt, polo or hoodie needs, and how to convert GSM and fabric width into weight, so you can plan a bulk order.',
+    lead: 'The fabric needed for one shirt depends on size, style, fabric width and how the pieces are laid out. Here is how to estimate it, and what to ask your manufacturer.',
+    sections: [
+      { h: 'Why there is no single number', p: ['People often ask for the cloth required for a shirt in meters. The honest answer is a range. It changes with the size, the fit (slim or oversized), sleeve length, the fabric width and how efficiently the pattern pieces are laid out on the roll.', 'For a bulk order, the factory calculates this from a marker (the cutting layout), so use the numbers below only for planning and budgeting.'] },
+      { h: 'Rough planning ranges per piece', p: ['These are approximate figures for adult sizes in standard knit fabric. Your real consumption can be higher or lower, so confirm with the factory.'], list: ['T-shirt: about 1.0 to 1.4 meters', 'Polo shirt: about 1.2 to 1.6 meters', 'Long sleeve T-shirt: about 1.3 to 1.7 meters', 'Hoodie or sweatshirt: often 1.6 to 2.4 meters, depending on the fit and hood'] },
+      { h: 'Convert GSM and width into weight', p: ['Fabric is often priced by weight, not length. You can convert with a simple formula.', 'Weight per running meter in grams = GSM x fabric width in meters. For example, 180 GSM fabric that is 1.5 meters wide weighs about 270 grams per running meter.', 'Fabric width is often quoted as open width or tubular width, so check which one your supplier means.'] },
+      { h: 'What affects the total', p: ['Sizes, because larger sizes use more fabric. Color blocking or panels, which add waste. Fabric with a directional print or stripes, which needs careful matching. A wastage allowance, usually a few percent, is also added to the order.'] },
+      { h: 'What to ask your manufacturer', p: ['Ask for the fabric consumption per piece for your style and size range, the fabric width and GSM, and the wastage allowance. A clear spec avoids surprises when the quote is prepared.'] },
+    ],
+    faq: [
+      ['How many meters of fabric for a T-shirt?', 'As a rough planning range, about 1.0 to 1.4 meters for an adult T-shirt, depending on size, fit and fabric width. The factory confirms the exact figure from the cutting layout.'],
+      ['Does GSM change how much fabric I need?', 'Not the length, but it changes the weight. Heavier GSM means more weight per meter, which affects cost when fabric is priced by kilogram.'],
+      ['Do I need to buy fabric myself for a bulk order?', 'No. SmartStitch sources and cuts the fabric as part of production. Share your product and quantity and we quote the full garment.'],
+    ],
+    related: [['Understand fabric weight in the GSM guide', '/guides/what-is-gsm-fabric-weight'], ['Custom T-shirt manufacturer', '/custom/t-shirts'], ['Custom polo shirt manufacturer', '/custom/polos'], ['Get a quote', '/quote']],
   },
 ];

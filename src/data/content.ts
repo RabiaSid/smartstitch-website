@@ -219,8 +219,8 @@ export const PRODUCT_PAGES: ProductPage[] = [
     ],
   },
   {
-    slug: 'polos', word: 'Polos', name: 'Polo shirts', h1: 'Custom polo shirt manufacturer', title: 'Custom embroidered polo shirt manufacturer',
-    intro: 'Piqué polos built for embroidery, for teams, uniforms and corporate brands. Samples from one piece, bulk from 50 pieces per design.',
+    slug: 'polos', word: 'Polos', name: 'Polo shirts', h1: 'Custom polo shirt manufacturer', title: 'Custom polo shirt manufacturers | Embroidered private label polos',
+    intro: 'We are a custom polo shirt manufacturer in Karachi. Piqué polos built for embroidery, for private label brands, teams, uniforms and corporate wear. Samples from one piece, bulk from 50 pieces per design.',
     img: 'polo-golf', w: 1200, h: 800, form: 'Polo shirt', looks: null,
     fabrics: ['Piqué cotton, 220 GSM', 'Poly-cotton blends'],
     fits: ['Classic regular', 'Slim'], // CONFIRM
@@ -230,6 +230,8 @@ export const PRODUCT_PAGES: ProductPage[] = [
       ['Why is piqué best for polos?', 'Piqué holds embroidery cleanly and is durable for uniforms and golf wear.'],
       ['Can you embroider our logo on a polo?', 'Yes. Send your logo (vector if possible) and we will place and proof it before production.'],
       ['Do you make team and corporate uniforms?', 'Yes. We handle size breakdowns and consistent branding across the whole order.'],
+      ['Do you make private label polo shirts?', 'Yes. We make private label polos with your own fabric choice, fit, woven or printed labels and embroidery. Bulk starts at 50 pieces per design and samples start from one piece.'],
+      ['Are you a polo shirt manufacturer or a reseller?', 'We are a manufacturer in Karachi. We cut, sew, decorate and quality check the polos ourselves, then ship by air or sea to the US, UAE and UK.'],
     ],
   },
 ];

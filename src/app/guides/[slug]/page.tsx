@@ -39,6 +39,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             {s.list && <ul>{s.list.map(t => <li key={t}>{t}</li>)}</ul>}
           </div>
         ))}
+        {g.related && <div><h2>Related</h2><ul>{g.related.map(([t, h]) => <li key={h}><Link href={h}>{t}</Link></li>)}</ul></div>}
       </article></div></section>
       <section className="sec alt"><div className="wrap two"><div><h2>Quick answers</h2></div><Faq items={g.faq} /></div></section>
       <section className="sec"><div className="wrap">

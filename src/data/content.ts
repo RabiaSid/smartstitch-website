@@ -173,6 +173,8 @@ export type ProductPage = {
   slug: string; name: string; word: string; h1: string; title: string; intro: string; img: string; w: number; h: number;
   form: string; looks: 'hoodies' | 'sweatshirts' | 'tees' | null;
   fabrics: string[]; fits: string[]; deco: string[]; faq: [string, string][]; metaDesc?: string;
+  // Optional long-form sections rendered between the details and pricing. Open each body with a direct answer (AI citability).
+  sections?: { h2: string; body: string[] }[];
 };
 const COMMON_DECO = ['Screen print', 'DTG (direct to garment)', 'Embroidery'];
 export const PRODUCT_PAGES: ProductPage[] = [
@@ -225,6 +227,45 @@ export const PRODUCT_PAGES: ProductPage[] = [
     fabrics: ['Piqué cotton, 220 GSM', 'Poly-cotton blends'],
     fits: ['Classic regular', 'Slim'], // CONFIRM
     deco: ['Embroidery (best on piqué)', 'Screen print', 'Woven labels'],
+    // DRAFT for owner review. Uses only confirmed facts: no fits, lead times or quote turnaround (those are CONFIRM).
+    sections: [
+      {
+        h2: 'Piqué or jersey: which fabric for a custom polo?',
+        body: [
+          'Piqué is the better choice for most custom polos. Its textured, waffle-like knit is breathable, holds its structure through repeated washing and gives embroidery a firm surface, so stitched logos sit flat and stay sharp.',
+          'Jersey is the smooth knit used for T-shirts. It feels softer and drapes more, but it is less structured and embroidery can pucker on it. Our standard polo fabric is 220 GSM piqué cotton, with poly-cotton blends available when you need easier care for uniforms.',
+        ],
+      },
+      {
+        h2: 'Embroidery or screen print on a polo?',
+        body: [
+          'Embroidery is the standard decoration for polo shirts. It looks premium on a chest logo, suits the piqué surface and lasts as long as the garment, which is why most corporate, team and golf polos are embroidered.',
+          'Screen print works for larger graphics, back prints or designs with many fine details that would be too small to stitch. Send your logo, ideally as a vector file, and we will recommend the method and send a free digital proof showing placement and size before production.',
+        ],
+      },
+      {
+        h2: 'What does GSM mean for a polo shirt?',
+        body: [
+          'GSM (grams per square metre) is the weight of the fabric. A higher GSM means a denser, more substantial polo; a lower GSM means a lighter, airier one. Our standard 220 GSM piqué gives a solid, professional feel suited to uniforms, corporate wear and retail polos.',
+          'If you need a different weight or blend for your market or climate, tell us in your brief and we will confirm the options in your quote. Our fabric guide explains GSM and fabric choices in more detail.',
+        ],
+      },
+      {
+        h2: 'How a custom polo order works',
+        body: [
+          'A custom polo order runs from quote to proof, sample, bulk production and shipping. Share the product, quantity per design and destination, and we send a quote.',
+          'Before anything is produced you get a free digital proof to approve. Samples are paid and start from one piece; if you confirm the bulk order, the sample cost is adjusted in your first bulk invoice. Bulk orders start at 50 pieces per design.',
+          'Payment is a 50% advance with the balance before dispatch, by Payoneer or bank transfer.',
+        ],
+      },
+      {
+        h2: 'Shipping custom polos to the US, UK and UAE',
+        body: [
+          'We make polos in Karachi and ship them to brands, teams and businesses in the United States, the United Kingdom and the United Arab Emirates by air or sea freight, on DAP or FOB terms.',
+          'Air freight suits smaller or urgent orders; sea freight suits larger volumes where cost per piece matters more than speed. We confirm the shipping method and terms with your quote.',
+        ],
+      },
+    ],
     faq: [
       ['What is the minimum order for custom polos?', 'Fifty pieces per design for bulk orders. Samples are available from one piece.'],
       ['Why is piqué best for polos?', 'Piqué holds embroidery cleanly and is durable for uniforms and golf wear.'],

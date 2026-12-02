@@ -38,6 +38,13 @@ export default function ProductPageView({ params }: { params: { slug: string } }
         <div className="ed-col"><i>03</i><h3>Decoration and labels</h3><ul>{p.deco.map(x => <li key={x}>{x}</li>)}</ul></div>
       </div></section>
 
+      {p.sections?.map(s => (
+        <section className="sec" key={s.h2}><div className="wrap two">
+          <div><h2>{s.h2}</h2></div>
+          <div>{s.body.map(t => <p className="lead" key={t}>{t}</p>)}</div>
+        </div></section>
+      ))}
+
       {looks.length > 0 && (
         <section className="sec"><div className="wrap">
           <div className="head"><h2>Recent {p.name.toLowerCase()} we have made</h2></div>

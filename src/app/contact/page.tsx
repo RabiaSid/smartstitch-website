@@ -5,8 +5,8 @@ import { SITE } from '@/data/content';
 import { BreadcrumbJsonLd } from '@/components/Schema';
 
 export const metadata: Metadata = {
-  title: 'Contact SmartStitch',
-  description: 'Contact SmartStitch, a custom apparel manufacturer in Karachi. Email, WhatsApp or send a quote request.',
+  title: 'Contact and quote requests',
+  description: 'Email, WhatsApp or send a quote request to our Karachi custom apparel team. Share your product, quantity and destination to get started.',
   alternates: { canonical: '/contact' },
 };
 

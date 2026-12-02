@@ -9,14 +9,15 @@ type Props = {
   box?: { label: string; href: string };  // "discover" box on the photo
   actions?: ReactNode;
   marquee?: string;
+  compact?: boolean;       // shorter hero on mobile (used by /quote so the form shows sooner)
 };
 
-export default function EdHero({ small, word, lead, img, box, actions, marquee }: Props) {
+export default function EdHero({ small, word, lead, img, box, actions, marquee, compact }: Props) {
   return (
     <>
-      <section className="eh" style={{ ['--n' as string]: Math.max(word.length, 6.5) } as CSSProperties}>
+      <section className={`eh${compact ? ' compact' : ''}`} style={{ ['--n' as string]: Math.max(word.length, 6.5) } as CSSProperties}>
         <div className="wrap">
-          <h1 className="eh-h1"><span className="eh-small">{small}</span><span className="eh-word">{word}</span></h1>
+          <h1 className="eh-h1"><span className="eh-small">{small}</span><span className="eh-word" aria-hidden="true">{word}</span></h1>
           {img && (
             <div className="eh-img">
               <Image src={img.src} alt={img.alt} width={img.w} height={img.h} priority sizes="(max-width:900px) 100vw, 1100px" />

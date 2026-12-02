@@ -7,7 +7,7 @@ import { FABRICS, FABRIC_BY_MARKET, CARE, FABRIC_FAQ } from '@/data/content';
 import { Faq, FaqJsonLd, CtaBand, HlList } from '@/components/Shell';
 
 export const metadata: Metadata = {
-  title: 'T-shirt fabric guide: GSM, print compatibility, care',
+  title: 'T-shirt fabric guide: GSM, print, care',
   description: 'Compare cotton, Pima, organic, poly-cotton, piqué and thermal fabrics by GSM, print method, washing and shrinkage, with picks for the US, UAE and UK.',
   alternates: { canonical: '/fabric-guide' },
 };

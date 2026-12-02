@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Fraunces, Manrope } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Loader } from '@/components/Shell';
+import Loader from '@/components/Loader';
 import { SiteJsonLd } from '@/components/Schema';
 import Analytics from '@/components/Analytics';
 import WhatsAppButton from '@/components/WhatsAppButton';

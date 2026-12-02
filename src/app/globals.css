@@ -485,3 +485,12 @@ a.card:hover{box-shadow:0 18px 40px rgba(10,31,68,.16)}
 .loader-inner{animation-duration:.4s}
 .loader img{animation:none}
 .loader .bar i{animation-duration:.45s}
+
+/* audit: mobile tap targets and shorter quote hero */
+@media(max-width:700px){
+  .eh.compact{padding:24px 0 10px}.eh.compact .eh-word{font-size:calc(80vw / var(--n))}.eh.compact .eh-sub{margin-top:8px}
+}
+.nb-burger{width:48px;height:48px}
+.pill{padding:14px 24px}
+.ft a,.ftr a{display:inline-block;padding:6px 0}
+.faq summary{padding-top:8px;padding-bottom:8px;min-height:44px}

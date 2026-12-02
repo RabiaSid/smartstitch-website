@@ -11,17 +11,6 @@ export function FaqJsonLd({ items }: { items: [string, string][] }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j) }} />;
 }
 
-export function Loader() {
-  return (
-    <div className="loader" aria-hidden="true">
-      <div className="loader-inner">
-        <Image src="/images/logo-white.webp" alt="" width={640} height={366} priority style={{ height: 96, width: 'auto' }} />
-        <div className="bar"><i /></div>
-      </div>
-    </div>
-  );
-}
-
 // Navy call-to-action band (from the old site's B2BCTA)
 export function CtaBand({ title = 'Need 50+ pieces?', text = 'Get a B2B quote with volume pricing and a free digital proof before production.' }: { title?: string; text?: string }) {
   const second = SITE.whatsapp ? { href: `https://wa.me/${SITE.whatsapp}`, label: 'WhatsApp us' } : SITE.email ? { href: `mailto:${SITE.email}`, label: 'Email us' } : { href: '/b2b', label: 'See B2B pricing' };
@@ -84,7 +73,7 @@ export function Gallery() {
     <section className="gal" aria-label="Sample colors and styles">
       <div className="wrap head"><h2>Every color, every kind of brand</h2><p className="lead">Tees, Pima, performance and streetwear, in the colors your customers ask for.</p></div>
       <div className="gal-track"><div>{[0, 1].map(k => GAL.map(g => (
-        <Image key={`${k}-${g}`} src={`/images/${g}.webp`} alt="" width={360} height={520} sizes="200px" unoptimized aria-hidden={k === 1} />
+        <Image key={`${k}-${g}`} src={`/images/${g}.webp`} alt={k === 0 ? `Custom apparel sample ${GAL.indexOf(g) + 1}` : ""} width={360} height={520} sizes="200px" aria-hidden={k === 1} />
       )))}</div></div>
     </section>
   );

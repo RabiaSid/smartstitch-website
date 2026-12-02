@@ -13,7 +13,7 @@ export function generateStaticParams() { return GUIDES.map(g => ({ slug: g.slug 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const g = GUIDES.find(x => x.slug === params.slug);
   if (!g) return {};
-  return { title: g.title, description: g.desc, alternates: { canonical: `/guides/${g.slug}` }, openGraph: { type: 'article', title: g.title, description: g.desc } };
+  return { title: g.seoTitle || g.title, description: g.desc, alternates: { canonical: `/guides/${g.slug}` }, openGraph: { type: 'article', title: g.title, description: g.desc } };
 }
 
 export default function GuidePage({ params }: { params: { slug: string } }) {
@@ -23,7 +23,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.desc,
     datePublished: g.date, dateModified: g.date, mainEntityOfPage: `${SITE.url}/guides/${g.slug}`,
-    author: { '@type': 'Organization', name: 'SmartStitch' }, publisher: { '@type': 'Organization', name: 'SmartStitch' },
+    image: `${SITE.url}/images/tee-duo.webp`, author: { '@id': `${SITE.url}/#org` }, publisher: { '@id': `${SITE.url}/#org` },
   };
   return (
     <div className="ed-page">

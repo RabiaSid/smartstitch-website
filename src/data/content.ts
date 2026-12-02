@@ -1,7 +1,7 @@
 // Edit business facts here. Items marked CONFIRM are placeholders carried over from the old site or estimated.
 export const SITE = {
   name: 'SmartStitch',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://smartstitch.online',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.smartstitch.online',
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || '', // digits only, e.g. 923001234567
   city: 'Karachi, Pakistan',
@@ -172,12 +172,12 @@ export const MAKE_LIST = [
 export type ProductPage = {
   slug: string; name: string; word: string; h1: string; title: string; intro: string; img: string; w: number; h: number;
   form: string; looks: 'hoodies' | 'sweatshirts' | 'tees' | null;
-  fabrics: string[]; fits: string[]; deco: string[]; faq: [string, string][];
+  fabrics: string[]; fits: string[]; deco: string[]; faq: [string, string][]; metaDesc?: string;
 };
 const COMMON_DECO = ['Screen print', 'DTG (direct to garment)', 'Embroidery'];
 export const PRODUCT_PAGES: ProductPage[] = [
   {
-    slug: 'hoodies', word: 'Hoodies', name: 'Hoodies', h1: 'Custom hoodies manufacturer', title: 'Custom hoodies manufacturer, 50-piece minimum',
+    slug: 'hoodies', word: 'Hoodies', name: 'Hoodies', h1: 'Custom hoodies manufacturer', title: 'Custom hoodies manufacturer, 50-piece minimum', metaDesc: 'Custom hoodies cut and sewn in Karachi: oversized, boxy or classic fits with your logo and labels. Samples from 1, bulk from 50 pieces per design.',
     intro: 'Heavyweight, oversized and boxy hoodies cut and sewn in Karachi with your logo, label and fit. Start with a sample, then bulk from 50 pieces per design, with a free digital proof.',
     img: 'street-charcoal', w: 800, h: 1000, form: 'Hoodie', looks: 'hoodies',
     fabrics: ['Fleece (weight and blend confirmed on your quote)', 'Cotton-blend options'], // CONFIRM exact GSM
@@ -205,7 +205,7 @@ export const PRODUCT_PAGES: ProductPage[] = [
     ],
   },
   {
-    slug: 'sweatshirts', word: 'Sweatshirts', name: 'Sweatshirts', h1: 'Custom sweatshirt manufacturer', title: 'Custom sweatshirt manufacturer, 50-piece minimum',
+    slug: 'sweatshirts', word: 'Sweatshirts', name: 'Sweatshirts', h1: 'Custom sweatshirt manufacturer', title: 'Custom sweatshirts, 50-piece minimum',
     intro: 'Crewneck sweatshirts made to your fit, with embroidery, print and woven labels. Samples from one piece, bulk from 50 pieces per design.',
     img: 'thermal', w: 800, h: 1200, form: 'Sweatshirt', looks: 'sweatshirts',
     fabrics: ['Cotton-blend thermal, 240 GSM', 'Fleece options (confirmed on your quote)'], // CONFIRM fleece
@@ -219,7 +219,7 @@ export const PRODUCT_PAGES: ProductPage[] = [
     ],
   },
   {
-    slug: 'polos', word: 'Polos', name: 'Polo shirts', h1: 'Custom polo shirt manufacturer', title: 'Custom polo shirt manufacturers | Embroidered private label polos',
+    slug: 'polos', word: 'Polos', name: 'Polo shirts', h1: 'Custom polo shirt manufacturer', title: 'Custom polo manufacturer, 50-piece minimum', metaDesc: 'Piqué polos built for embroidery, made in Karachi for private label brands and uniforms. Samples from 1 piece, bulk from 50 per design.',
     intro: 'We are a custom polo shirt manufacturer in Karachi. Piqué polos built for embroidery, for private label brands, teams, uniforms and corporate wear. Samples from one piece, bulk from 50 pieces per design.',
     img: 'polo-golf', w: 1200, h: 800, form: 'Polo shirt', looks: null,
     fabrics: ['Piqué cotton, 220 GSM', 'Poly-cotton blends'],

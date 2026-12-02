@@ -14,7 +14,7 @@ export function generateStaticParams() { return PRODUCT_PAGES.map(p => ({ slug: 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const p = PRODUCT_PAGES.find(x => x.slug === params.slug);
   if (!p) return {};
-  return { title: p.title, description: p.intro, alternates: { canonical: `/custom/${p.slug}` } };
+  return { title: p.title, description: p.metaDesc || p.intro, alternates: { canonical: `/custom/${p.slug}` } };
 }
 
 export default function ProductPageView({ params }: { params: { slug: string } }) {
@@ -26,7 +26,7 @@ export default function ProductPageView({ params }: { params: { slug: string } }
     <div className="ed-page">
       <FaqJsonLd items={p.faq} />
       <BreadcrumbJsonLd trail={[['Home', '/'], [p.name, `/custom/${p.slug}`]]} />
-      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Service', name: p.h1, serviceType: `Custom ${p.name.toLowerCase()} manufacturing`, provider: { '@id': `${SITE.url}/#org` }, description: p.intro, url: `${SITE.url}/custom/${p.slug}` }} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Service', name: p.h1, serviceType: `Custom ${p.name.toLowerCase()} manufacturing`, '@id': `${SITE.url}/custom/${p.slug}#service`, provider: { '@id': `${SITE.url}/#org` }, description: p.intro, url: `${SITE.url}/custom/${p.slug}` }} />
 
       <EdHero small={p.h1} word={p.word} lead={p.intro} img={{ src: `/images/${p.img}.webp`, alt: `Custom ${p.name.toLowerCase()} by SmartStitch`, w: p.w, h: p.h }} box={{ label: `Get a ${p.name.toLowerCase()} quote`, href: '#quote' }}
         marquee={`CUSTOM ${p.name.toUpperCase()} ✦ 50-PIECE MINIMUM ✦ FREE DIGITAL PROOF`}

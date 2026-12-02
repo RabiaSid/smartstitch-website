@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd } from '@/components/Schema';
 import Link from 'next/link';
 import { CtaBand } from '@/components/Shell';
 
-export const metadata: Metadata = { title: 'About', description: 'SmartStitch is a Karachi-based custom apparel manufacturer serving brands and businesses in the US, UAE and UK.', alternates: { canonical: '/about' } };
+export const metadata: Metadata = { title: 'About: Karachi custom apparel manufacturer', description: 'Karachi-based custom apparel manufacturer for US, UAE and UK brands. Samples from 1 piece, bulk from 50 per design, fabric specs published.', alternates: { canonical: '/about' } };
 
 export default function About() {
   return (

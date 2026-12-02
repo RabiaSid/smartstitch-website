@@ -11,8 +11,8 @@ import { CountUp, Fx } from '@/components/Fx';
 const WORDS = ['T-shirts', 'Polos', 'Hoodies', 'Streetwear', 'Performance wear', 'Long sleeves', 'Private label'];
 
 export const metadata: Metadata = {
-  title: { absolute: 'Custom Apparel Manufacturer in Pakistan | Hoodies, T-shirts, Polos | SmartStitch' },
-  description: 'SmartStitch is a custom apparel manufacturer in Karachi. Private label hoodies, sweatshirts, T-shirts and polos for US, UAE and UK brands. Bulk from 50 pieces per design, samples from 1, free digital proof.',
+  title: { absolute: 'Custom Apparel Manufacturer in Karachi | SmartStitch' },
+  description: 'Karachi custom apparel manufacturer for US, UAE and UK brands. Hoodies, tees and polos from 50 pieces per design, samples from 1, free digital proof.',
   alternates: { canonical: '/' },
 };
 

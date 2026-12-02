@@ -15,7 +15,7 @@ const FAQ: [string, string][] = [
 ];
 
 export const metadata: Metadata = {
-  title: 'Private label clothing manufacturer, 50-piece minimum',
+  title: 'Private label clothing manufacturer',
   description: 'Launch your own apparel brand. Custom labels, hang tags and packaging on hoodies, T-shirts and sweatshirts, from 50 pieces per design.',
   alternates: { canonical: '/private-label' },
 };

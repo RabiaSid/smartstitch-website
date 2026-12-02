@@ -3,6 +3,14 @@ export default {
   images: { formats: ['image/avif', 'image/webp'] },
   experimental: { serverComponentsExternalPackages: ['mongodb', 'nodemailer'] },
   // Old shop/blog URLs -> closest new page (keeps Google rankings, avoids 404s)
+  async headers() {
+    return [{ source: '/:path*', headers: [
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+    ] }];
+  },
   async redirects() {
     const to = (source, destination) => ({ source, destination, permanent: true });
     return [

@@ -2,12 +2,12 @@ export type Guide = {
   slug: string; title: string; word: string; desc: string; date: string; read: string;
   lead: string; sections: { h: string; p: string[]; list?: string[] }[];
   faq: [string, string][];
-  related?: [string, string][];
+  related?: [string, string][]; seoTitle?: string;
 };
 
 export const GUIDES: Guide[] = [
   {
-    slug: 'how-to-order-custom-apparel-wholesale',
+    slug: 'how-to-order-custom-apparel-wholesale', seoTitle: 'How to order custom apparel wholesale',
     title: 'How to order custom apparel wholesale: step by step',
     word: 'ORDER', date: '2026-11-21', read: '5 min',
     desc: 'A clear walkthrough of ordering custom T-shirts, polos and hoodies in bulk: what to prepare, how proofs and samples work, and what to expect until delivery.',
@@ -26,7 +26,7 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
-    slug: 'embroidery-vs-screen-printing',
+    slug: 'embroidery-vs-screen-printing', seoTitle: 'Embroidery vs screen printing for your order',
     title: 'Embroidery vs screen printing: which is right for your order?',
     word: 'STITCH', date: '2026-11-21', read: '4 min',
     desc: 'Embroidery or screen print? Compare look, durability, cost behavior and the garments each method suits best, so you can pick the right one for your logo.',
@@ -43,7 +43,7 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
-    slug: 'what-is-gsm-fabric-weight',
+    slug: 'what-is-gsm-fabric-weight', seoTitle: 'What is GSM? Choosing fabric weight for tees',
     title: 'What is GSM? How to choose fabric weight for T-shirts and hoodies',
     word: 'GSM', date: '2026-11-21', read: '4 min',
     desc: 'GSM is fabric weight in grams per square meter. Learn what it means for feel, warmth and print quality, and how to choose it for T-shirts, polos and hoodies.',
@@ -78,7 +78,7 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
-    slug: 'shipping-custom-apparel-from-pakistan',
+    slug: 'shipping-custom-apparel-from-pakistan', seoTitle: 'Shipping custom apparel from Pakistan',
     title: 'Shipping custom apparel from Pakistan to the US, UAE and UK',
     word: 'SHIP', date: '2026-11-21', read: '5 min',
     desc: 'What to know before shipping custom apparel from Karachi to the US, UAE or UK: courier options, customs paperwork, who pays duties and how to avoid delays.',
@@ -96,7 +96,7 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
-    slug: 'how-much-fabric-for-a-shirt',
+    slug: 'how-much-fabric-for-a-shirt', seoTitle: 'How much fabric for a T-shirt? Meters and GSM',
     title: 'How much fabric is needed for a shirt? Meters, kilograms and GSM explained',
     word: 'FABRIC', date: '2026-12-02', read: '4 min',
     desc: 'Estimate how many meters of fabric a T-shirt, polo or hoodie needs, and how to convert GSM and fabric width into weight, so you can plan a bulk order.',

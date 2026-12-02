@@ -11,7 +11,7 @@ export default function Quote() {
     <>
     <BreadcrumbJsonLd trail={[['Home','/'],['Get a quote','/quote']]} />
     <div className="ed-page">
-    <EdHero small="Request a" word="QUOTE" lead="A detailed brief gets you a faster, more accurate price. Replies within 24 hours, no obligation." marquee="Free digital proof ✦ 50-piece minimum ✦ DHL Express" />
+    <EdHero compact small="Request a" word="QUOTE" lead="A detailed brief gets you a faster, more accurate price. Replies within 24 hours, no obligation." marquee="Free digital proof ✦ 50-piece minimum ✦ DHL Express" />
     <section className="sec"><div className="wrap two">
       <div>
         <h2>What to include</h2>

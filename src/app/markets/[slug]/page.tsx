@@ -13,7 +13,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const m = MARKETS.find(x => x.slug === params.slug);
   if (!m) return {};
   return {
-    title: `Custom apparel manufacturer for ${m.name} brands`,
+    title: `Custom apparel manufacturer for ${m.short} brands`,
     description: `${m.intro} ${m.transit}.`,
     alternates: { canonical: `/markets/${m.slug}` },
   };

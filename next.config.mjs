@@ -14,6 +14,8 @@ export default {
   async redirects() {
     const to = (source, destination) => ({ source, destination, permanent: true });
     return [
+      // Old /customize?product=N -> product page. Must stay above the generic /customize rule.
+      { source: '/customize', has: [{ type: 'query', key: 'product', value: '2' }], destination: '/custom/t-shirts', permanent: true },
       to('/products', '/quote'), to('/products/:path*', '/quote'),
       to('/made-to-order', '/b2b'), to('/made-to-order/:path*', '/b2b'),
       to('/customize', '/quote'), to('/cart', '/quote'), to('/checkout', '/quote'),
